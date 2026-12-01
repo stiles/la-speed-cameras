@@ -45,8 +45,8 @@
   "speed_collisions": 6,
   "percent_speeding": 1.9,
   "length_miles": 0.28,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "9-8",
   "hoods": [
    "florence"
@@ -213,7 +213,7 @@
   "length_miles": 0.53,
   "status": "construction",
   "status_label": "Under Construction",
-  "system_id": "4-6",
+  "system_id": null,
   "hoods": [
    "sherman-oaks",
    "van-nuys"
@@ -345,8 +345,8 @@
   "speed_collisions": 2,
   "percent_speeding": 7.4,
   "length_miles": 0.26,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "14-2",
   "hoods": [
    "boyle-heights"
@@ -648,8 +648,8 @@
   "speed_collisions": 5,
   "percent_speeding": 3.7,
   "length_miles": 0.14,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "4-5",
   "hoods": [
    "hollywood"
@@ -681,8 +681,8 @@
   "speed_collisions": 5,
   "percent_speeding": 3.4,
   "length_miles": 0.29,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "14-7",
   "hoods": [
    "el-sereno",
@@ -748,8 +748,8 @@
   "speed_collisions": 11,
   "percent_speeding": 0.8,
   "length_miles": 0.16,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "2-2",
   "hoods": [
    "north-hollywood"
@@ -781,8 +781,8 @@
   "speed_collisions": 7,
   "percent_speeding": 1.8,
   "length_miles": 0.17,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "7-4",
   "hoods": [
    "pacoima"
@@ -814,8 +814,8 @@
   "speed_collisions": 4,
   "percent_speeding": 5.0,
   "length_miles": 0.6,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "7-6",
   "hoods": [
    "pacoima"
@@ -982,8 +982,8 @@
   "speed_collisions": 16,
   "percent_speeding": 8.5,
   "length_miles": 0.26,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "15-1",
   "hoods": [
    "wilmington"
@@ -1318,8 +1318,8 @@
   "speed_collisions": 3,
   "percent_speeding": 11.3,
   "length_miles": 0.22,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "7-7",
   "hoods": [
    "north-hills",
@@ -1352,8 +1352,8 @@
   "speed_collisions": 7,
   "percent_speeding": 12.5,
   "length_miles": 0.27,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-1",
   "hoods": [
    "north-hills",
@@ -1486,8 +1486,8 @@
   "speed_collisions": 9,
   "percent_speeding": 5.2,
   "length_miles": 0.22,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-2",
   "hoods": [
    "reseda",
@@ -1553,8 +1553,8 @@
   "speed_collisions": 5,
   "percent_speeding": 2.7,
   "length_miles": 0.16,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-6",
   "hoods": [
    "reseda"
@@ -1720,8 +1720,8 @@
   "speed_collisions": 15,
   "percent_speeding": 1.0,
   "length_miles": 0.09,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "9-4",
   "hoods": [
    "vermont-slauson"
@@ -1753,8 +1753,8 @@
   "speed_collisions": 31,
   "percent_speeding": 1.1,
   "length_miles": 0.31,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "8-9",
   "hoods": [
    "vermont-slauson"
@@ -2056,8 +2056,8 @@
   "speed_collisions": 7,
   "percent_speeding": 3.1,
   "length_miles": 0.16,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "8-6",
   "hoods": [
    "harvard-park",
@@ -2221,8 +2221,8 @@
   "speed_collisions": 21,
   "percent_speeding": 0.6,
   "length_miles": 0.18,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "9-2",
   "hoods": [
    "vermont-slauson"
@@ -2389,8 +2389,8 @@
   "speed_collisions": 9,
   "percent_speeding": 8.1,
   "length_miles": 0.28,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-7",
   "hoods": [
    "van-nuys"
@@ -2488,8 +2488,8 @@
   "speed_collisions": 9,
   "percent_speeding": 9.8,
   "length_miles": 0.38,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-6",
   "hoods": [
    "van-nuys"
@@ -2520,8 +2520,8 @@
   "speed_collisions": 5,
   "percent_speeding": 16.6,
   "length_miles": 0.29,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "4-4",
   "hoods": [
    "reseda"
@@ -2586,8 +2586,8 @@
   "speed_collisions": 10,
   "percent_speeding": 8.1,
   "length_miles": 0.41,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-7",
   "hoods": [
    "reseda"
@@ -2686,8 +2686,8 @@
   "speed_collisions": 8,
   "percent_speeding": 5.0,
   "length_miles": 0.19,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "7-2",
   "hoods": [
    "pacoima"
@@ -2719,8 +2719,8 @@
   "speed_collisions": 1,
   "percent_speeding": 5.6,
   "length_miles": 0.15,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "7-8",
   "hoods": [
    "pacoima"
@@ -2752,8 +2752,8 @@
   "speed_collisions": 6,
   "percent_speeding": 6.2,
   "length_miles": 0.18,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-5",
   "hoods": [
    "winnetka"
@@ -2785,8 +2785,8 @@
   "speed_collisions": 10,
   "percent_speeding": 4.2,
   "length_miles": 0.34,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "2-6",
   "hoods": [
    "valley-glen"
@@ -2818,8 +2818,8 @@
   "speed_collisions": 13,
   "percent_speeding": 5.6,
   "length_miles": 0.54,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-5",
   "hoods": [
    "van-nuys"
@@ -2884,8 +2884,8 @@
   "speed_collisions": 11,
   "percent_speeding": 11.6,
   "length_miles": 0.68,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-4",
   "hoods": [
    "woodland-hills"
@@ -2950,8 +2950,8 @@
   "speed_collisions": 8,
   "percent_speeding": 1.8,
   "length_miles": 0.3,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-8",
   "hoods": [
    "reseda",
@@ -3050,8 +3050,8 @@
   "speed_collisions": 5,
   "percent_speeding": 3.1,
   "length_miles": 0.36,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-1",
   "hoods": [
    "reseda",
@@ -3084,8 +3084,8 @@
   "speed_collisions": 6,
   "percent_speeding": 1.5,
   "length_miles": 0.24,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "4-2",
   "hoods": [
    "encino",
@@ -3118,8 +3118,8 @@
   "speed_collisions": 6,
   "percent_speeding": 3.7,
   "length_miles": 0.37,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-3",
   "hoods": [
    "lake-balboa",
@@ -3152,8 +3152,8 @@
   "speed_collisions": 5,
   "percent_speeding": 4.7,
   "length_miles": 0.23,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "2-8",
   "hoods": [
    "valley-glen"
@@ -3352,8 +3352,8 @@
   "speed_collisions": 15,
   "percent_speeding": 2.7,
   "length_miles": 0.2,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "8-4",
   "hoods": [
    "chesterfield-square",
@@ -3420,8 +3420,8 @@
   "speed_collisions": 9,
   "percent_speeding": 4.0,
   "length_miles": 0.28,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "8-5",
   "hoods": [
    "harvard-park",
@@ -3454,8 +3454,8 @@
   "speed_collisions": 21,
   "percent_speeding": 0.8,
   "length_miles": 0.29,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "9-5",
   "hoods": [
    "vermont-slauson"
@@ -3790,8 +3790,8 @@
   "speed_collisions": 10,
   "percent_speeding": 2.9,
   "length_miles": 0.23,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "13-2",
   "hoods": [
    "hollywood"
@@ -4054,8 +4054,8 @@
   "speed_collisions": 12,
   "percent_speeding": 3.8,
   "length_miles": 0.28,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "1-8",
   "hoods": [
    "westlake"
@@ -4087,8 +4087,8 @@
   "speed_collisions": 3,
   "percent_speeding": 20.0,
   "length_miles": 0.2,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "3-3",
   "hoods": [
    "winnetka"
@@ -4153,8 +4153,8 @@
   "speed_collisions": 6,
   "percent_speeding": 10.9,
   "length_miles": 0.39,
-  "status": "construction",
-  "status_label": "Under Construction",
+  "status": "warning",
+  "status_label": "Warning Live",
   "system_id": "6-9",
   "hoods": [
    "arleta",
