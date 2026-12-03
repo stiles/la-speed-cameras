@@ -24,80 +24,80 @@
    -118.442366,
    34.238387
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "woodman-ave-terra-bella-st-to-nordhoff-st-sb": {
   "coords": [
    -118.442603,
    34.238198
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "figueroa-st-67th-st-to-68th-st-sb": {
   "coords": [
    -118.282807,
    33.978644
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "figueroa-st-67th-st-to-68th-st-cam": {
   "coords": [
    -118.282807,
    33.978205
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "normandie-ave-62nd-st-to-64th-st-nb": {
   "coords": [
    -118.30016,
    33.98201
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "normandie-ave-62nd-st-to-64th-st-sb": {
   "coords": [
    -118.300365,
    33.981823
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vanowen-st-sepulveda-blvd-to-columbus-ave-eb": {
   "coords": [
    -118.462946,
    34.193843
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vanowen-st-sepulveda-blvd-to-columbus-ave-wb": {
   "coords": [
    -118.462585,
    34.194009
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "white-oak-ave-ventura-blvd-to-margate-st-nb": {
   "coords": [
@@ -144,20 +144,20 @@
    -118.413348,
    34.272333
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "van-nuys-blvd-herrick-ave-to-de-haven-ave-wb": {
   "coords": [
    -118.413677,
    34.272404
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "woodman-ave-roscoe-blvd-to-strathern-nb": {
   "coords": [
@@ -184,20 +184,20 @@
    -118.551849,
    34.200948
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sherman-way-vanalden-ave-to-calvin-ave-wb": {
   "coords": [
    -118.55182,
    34.201254
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vernon-ave-wadsworth-ave-to-hooper-ave-eb": {
   "coords": [
@@ -284,20 +284,20 @@
    -118.298567,
    33.982273
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "gage-ave-halldale-ave-to-raymond-ave-wb": {
   "coords": [
    -118.298938,
    33.982426
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "martin-luther-king-jr-blvd-saint-andrews-pl-to-hobart-blvd-eb": {
   "coords": [
@@ -324,40 +324,40 @@
    -118.562738,
    34.193733
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vanowen-st-hatillo-ave-to-corbin-ave-wb": {
   "coords": [
    -118.56288,
    34.193906
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "reseda-blvd-erwin-st-to-victory-blvd-nb": {
   "coords": [
    -118.53591,
    34.185432
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "reseda-blvd-erwin-st-to-victory-blvd-sb": {
   "coords": [
    -118.536158,
    34.185244
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "balboa-blvd-orange-line-busway-to-archwood-st-nb": {
   "coords": [
@@ -464,40 +464,40 @@
    -118.53872,
    34.186712
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-la-river-to-canby-ave-cam-2": {
   "coords": [
    -118.538431,
    34.186482
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-la-river-to-newcastle-ave-eb": {
   "coords": [
    -118.525337,
    34.186508
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-la-river-to-newcastle-ave-wb": {
   "coords": [
    -118.528197,
    34.186702
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "polk-st-glenoaks-blvd-to-borden-ave-nb": {
   "coords": [
@@ -564,20 +564,20 @@
    -118.285859,
    34.061724
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "wilshire-blvd-rampart-blvd-to-park-view-st-wb": {
   "coords": [
    -118.284363,
    34.061944
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "6th-st-berendo-st-to-vermont-ave-eb": {
   "coords": [
@@ -624,20 +624,20 @@
    -118.31903,
    33.974481
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "florence-ave-van-ness-ave-to-3rd-ave-wb": {
   "coords": [
    -118.319259,
    33.974688
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "fairfax-ave-clinton-st-to-waring-ave-nb": {
   "coords": [
@@ -684,20 +684,20 @@
    -118.526738,
    34.200979
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sherman-way-lindley-ave-to-hesperia-ave-wb": {
   "coords": [
    -118.526772,
    34.201284
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "foothill-blvd-newhome-ave-to-sherman-grove-ave-eb": {
   "coords": [
@@ -724,20 +724,20 @@
    -118.284835,
    33.982294
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "gage-ave-hoover-st-to-figueroa-st-wb": {
   "coords": [
    -118.285117,
    33.982448
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "la-cienega-blvd-pico-blvd-to-olympic-blvd-nb": {
   "coords": [
@@ -764,60 +764,60 @@
    -118.429229,
    34.186568
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-mammoth-ave-to-ventura-canyon-ave-wb": {
   "coords": [
    -118.429216,
    34.186775
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "avalon-blvd-sandison-st-to-n-st-nb": {
   "coords": [
    -118.263522,
    33.792088
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "avalon-blvd-sandison-st-to-n-st-nb-2": {
   "coords": [
    -118.263284,
    33.79236
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sepulveda-blvd-stagg-st-to-saticoy-st-nb": {
   "coords": [
    -118.466086,
    34.209445
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sepulveda-blvd-stagg-st-to-saticoy-st-sb": {
   "coords": [
    -118.466338,
    34.209665
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "wilmington-ave-110th-st-to-113th-st-nb": {
   "coords": [
@@ -864,20 +864,20 @@
    -118.28255,
    33.982956
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "figueroa-st-62nd-st-to-gage-ave-sb": {
   "coords": [
    -118.282803,
    33.982831
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "melrose-ave-hayworth-ave-to-orange-grove-ave-eb": {
   "coords": [
@@ -944,20 +944,20 @@
    -118.396397,
    34.193173
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "laurel-canyon-blvd-archwood-st-to-vanowen-st-sb": {
   "coords": [
    -118.39665,
    34.19182
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "la-cienega-blvd-18th-st-to-horner-st-nb": {
   "coords": [
@@ -1004,60 +1004,60 @@
    -118.535937,
    34.202482
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "reseda-blvd-wyandotte-st-to-valerio-st-sb": {
   "coords": [
    -118.536187,
    34.203856
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "nordhoff-st-noble-ave-to-la-river-eb": {
   "coords": [
    -118.459696,
    34.235377
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "nordhoff-st-noble-ave-to-la-river-wb": {
   "coords": [
    -118.460065,
    34.235584
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sunset-blvd-bronson-ave-to-101-fwy-eb": {
   "coords": [
    -118.316757,
    34.097954
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "sunset-blvd-bronson-ave-to-101-fwy-wb": {
   "coords": [
    -118.316991,
    34.098162
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "slauson-ave-brentwood-st-to-inskeep-ave-eb": {
   "coords": [
@@ -1234,20 +1234,20 @@
    -118.442439,
    34.268623
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "laurel-canyon-blvd-wolfskill-st-to-pacoima-wash-sb": {
   "coords": [
    -118.442498,
    34.268363
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "3rd-st-virgil-ave-to-commonwealth-ave-eb": {
   "coords": [
@@ -1374,20 +1374,20 @@
    -118.455931,
    34.235347
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "nordhoff-st-pacoima-wash-to-cedros-ave-wb": {
   "coords": [
    -118.455683,
    34.235557
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "central-ave-89th-st-to-92nd-ave-nb": {
   "coords": [
@@ -1454,20 +1454,20 @@
    -118.570907,
    34.213499
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "winnetka-ave-arminta-st-to-strathern-st-sb": {
   "coords": [
    -118.571161,
    34.215048
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "barrington-ave-ohio-ave-to-santa-monica-blvd-sb": {
   "coords": [
@@ -1694,20 +1694,20 @@
    -118.505023,
    34.186508
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-louise-ave-to-high-tech-los-angeles-east-driveway-wb": {
   "coords": [
    -118.506779,
    34.186747
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "venice-blvd-lincoln-blvd-to-pisani-pl-eb": {
   "coords": [
@@ -1754,30 +1754,30 @@
    -118.454728,
    34.201229
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vermont-ave-57th-st-to-58th-pl-nb": {
   "coords": [
    -118.291403,
    33.990772
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vermont-ave-57th-st-to-58th-pl-sb": {
   "coords": [
    -118.291589,
    33.990946
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "florence-ave-vermont-ave-to-hoover-st-eb": {
   "coords": [
@@ -1894,20 +1894,20 @@
    -118.415389,
    34.193871
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vanowen-st-morse-ave-to-goodland-ave-wb": {
   "coords": [
    -118.412739,
    34.194035
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "washington-blvd-3rd-ave-to-van-ness-ave-eb": {
   "coords": [
@@ -1934,20 +1934,20 @@
    -118.206587,
    34.038402
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "4th-st-mott-ave-to-evergreen-ave-cam": {
   "coords": [
    -118.206538,
    34.038185
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "la-brea-ave-1st-st-to-beverly-blvd-nb": {
   "coords": [
@@ -1994,40 +1994,40 @@
    -118.265061,
    33.970352
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "avalon-blvd-74th-st-to-77th-st-sb": {
   "coords": [
    -118.265274,
    33.970668
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "laurel-canyon-blvd-mercer-st-to-hoyt-st-nb": {
   "coords": [
    -118.432914,
    34.259686
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "laurel-canyon-blvd-mercer-st-to-hoyt-st-sb": {
   "coords": [
    -118.433643,
    34.26006
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "santa-monica-blvd-hobart-blvd-to-normandie-ave-eb": {
   "coords": [
@@ -2074,20 +2074,20 @@
    -118.569937,
    34.171204
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "ventura-blvd-winnetka-ave-to-quakertown-ave-wb": {
   "coords": [
    -118.570121,
    34.171384
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vermont-ave-66st-st-to-florence-ave-nb": {
   "coords": [
@@ -2144,20 +2144,20 @@
    -118.433254,
    34.257827
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "van-nuys-blvd-5-fwy-to-laurel-canyon-blvd-sb": {
   "coords": [
    -118.433449,
    34.257961
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-kester-ave-to-cedros-ave-eb": {
   "coords": [
@@ -2184,20 +2184,20 @@
    -118.189019,
    34.084723
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "huntington-dr-topaz-st-to-monterey-rd-sb": {
   "coords": [
    -118.189143,
    34.084892
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "highland-ave-franklin-pl-to-camrose-dr-nb": {
   "coords": [
@@ -2304,20 +2304,20 @@
    -118.35111,
    34.101578
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "hollywood-blvd-vista-st-to-camino-palmero-st-wb": {
   "coords": [
    -118.350769,
    34.101715
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "vista-del-mar-city-limit-to-culver-blvd-nb": {
   "coords": [
@@ -2424,20 +2424,20 @@
    -118.55756,
    34.186469
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "victory-blvd-belmar-ave-to-tampa-ave-wb": {
   "coords": [
    -118.554242,
    34.186683
   ],
-  "status": "warning",
-  "status_label": "Warning Live",
+  "status": "construction",
+  "status_label": "Under Construction",
   "first_seen": "2026-10-06",
-  "status_changed_at": "2026-11-30"
+  "status_changed_at": "2026-12-03"
  },
  "mulholland-dr-calneva-to-corda-eb": {
   "coords": [

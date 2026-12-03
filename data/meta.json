@@ -1,14 +1,14 @@
 {
- "data_updated": "2026-11-30",
+ "data_updated": "2026-12-03",
  "sources": {
   "corridors": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/ApprovedLocations_04012026_view/FeatureServer/0",
-  "status": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraSystems_streetnames2/FeatureServer/0",
-  "cameras": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraLocations_09302026/FeatureServer/0"
+  "cameras": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraLocations_09302026/FeatureServer/0",
+  "status": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraSystemLabels_view/FeatureServer/0"
  },
  "source_edited": {
   "corridors": "2026-04-01T21:43:19.164000+00:00",
-  "status": "2026-11-30T17:37:06.164000+00:00",
-  "cameras": "2026-09-30T20:28:21.264000+00:00"
+  "cameras": "2026-09-30T20:28:21.264000+00:00",
+  "status": "2026-10-30T19:52:57.210000+00:00"
  },
  "counts": {
   "cameras": 246,
@@ -18,8 +18,8 @@
   "miles": 39.6
  },
  "status_counts": {
-  "construction": 120,
-  "warning": 126
+  "construction": 195,
+  "warning": 51
  },
  "warnings": [
   "camera figueroa-st-67th-st-to-68th-st-cam has no enforced direction",
@@ -37,6 +37,12 @@
   "wilshire-blvd-rampart-blvd-to-park-view-st-wb sits inside District 10 but LADOT lists District 1"
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "changes": [
+    "Status changed on 75 cameras: 4th-st-mott-ave-to-evergreen-ave-cam (Warning Live -> Under Construction), 4th-st-mott-ave-to-evergreen-ave-wb (Warning Live -> Under Construction), avalon-blvd-74th-st-to-77th-st-nb (Warning Live -> Under Construction), avalon-blvd-74th-st-to-77th-st-sb (Warning Live -> Under Construction), avalon-blvd-sandison-st-to-n-st-nb (Warning Live -> Under Construction), avalon-blvd-sandison-st-to-n-st-nb-2 (Warning Live -> Under Construction), figueroa-st-62nd-st-to-gage-ave-nb (Warning Live -> Under Construction), figueroa-st-62nd-st-to-gage-ave-sb (Warning Live -> Under Construction), figueroa-st-67th-st-to-68th-st-cam (Warning Live -> Under Construction), figueroa-st-67th-st-to-68th-st-sb (Warning Live -> Under Construction), florence-ave-van-ness-ave-to-3rd-ave-eb (Warning Live -> Under Construction), florence-ave-van-ness-ave-to-3rd-ave-wb (Warning Live -> Under Construction), gage-ave-halldale-ave-to-raymond-ave-eb (Warning Live -> Under Construction), gage-ave-halldale-ave-to-raymond-ave-wb (Warning Live -> Under Construction), gage-ave-hoover-st-to-figueroa-st-eb (Warning Live -> Under Construction), gage-ave-hoover-st-to-figueroa-st-wb (Warning Live -> Under Construction), hollywood-blvd-vista-st-to-camino-palmero-st-eb (Warning Live -> Under Construction), hollywood-blvd-vista-st-to-camino-palmero-st-wb (Warning Live -> Under Construction), huntington-dr-topaz-st-to-monterey-rd-nb (Warning Live -> Under Construction), huntington-dr-topaz-st-to-monterey-rd-sb (Warning Live -> Under Construction)"
+   ]
+  },
   {
    "date": "2026-11-30",
    "changes": [
